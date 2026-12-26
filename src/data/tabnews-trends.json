@@ -1,288 +1,336 @@
 {
-  "generatedAt": "2026-09-10T02:18:48.783Z",
-  "postsAnalyzed": 30890,
+  "generatedAt": "2026-12-26T01:51:24.686Z",
+  "postsAnalyzed": 33693,
   "nodes": [
-    {
-      "id": "Git",
-      "label": "Git",
-      "count": 192,
-      "tabcoins": 1093
-    },
-    {
-      "id": "GitHub",
-      "label": "GitHub",
-      "count": 437,
-      "tabcoins": 2861
-    },
-    {
-      "id": "IA/LLM",
-      "label": "IA/LLM",
-      "count": 2170,
-      "tabcoins": 6364
-    },
-    {
-      "id": "ChatGPT",
-      "label": "ChatGPT",
-      "count": 429,
-      "tabcoins": 1248
-    },
-    {
-      "id": "Claude",
-      "label": "Claude",
-      "count": 239,
-      "tabcoins": 596
-    },
-    {
-      "id": "JavaScript",
-      "label": "JavaScript",
-      "count": 509,
-      "tabcoins": 2032
-    },
-    {
-      "id": "CI/CD",
-      "label": "CI/CD",
-      "count": 14,
-      "tabcoins": 101
-    },
-    {
-      "id": "Golang",
-      "label": "Golang",
-      "count": 49,
-      "tabcoins": 202
-    },
-    {
-      "id": "Rust",
-      "label": "Rust",
-      "count": 216,
-      "tabcoins": 1249
-    },
-    {
-      "id": "Linux",
-      "label": "Linux",
-      "count": 403,
-      "tabcoins": 1731
-    },
-    {
-      "id": "PHP",
-      "label": "PHP",
-      "count": 225,
-      "tabcoins": 869
-    },
-    {
-      "id": "DevOps",
-      "label": "DevOps",
-      "count": 44,
-      "tabcoins": 179
-    },
-    {
-      "id": "Java",
-      "label": "Java",
-      "count": 277,
-      "tabcoins": 773
-    },
-    {
-      "id": "WebAssembly",
-      "label": "WebAssembly",
-      "count": 16,
-      "tabcoins": 59
-    },
-    {
-      "id": "Next.js",
-      "label": "Next.js",
-      "count": 214,
-      "tabcoins": 760
-    },
-    {
-      "id": "Playwright",
-      "label": "Playwright",
-      "count": 5,
-      "tabcoins": 15
-    },
     {
       "id": "Python",
       "label": "Python",
-      "count": 508,
-      "tabcoins": 1999
-    },
-    {
-      "id": "AWS",
-      "label": "AWS",
-      "count": 131,
-      "tabcoins": 325
-    },
-    {
-      "id": "Serverless",
-      "label": "Serverless",
-      "count": 31,
-      "tabcoins": 89
+      "count": 559,
+      "tabcoins": 2037
     },
     {
       "id": "Laravel",
       "label": "Laravel",
-      "count": 95,
-      "tabcoins": 250
+      "count": 100,
+      "tabcoins": 262
     },
     {
-      "id": "Node.js",
-      "label": "Node.js",
-      "count": 246,
-      "tabcoins": 1386
+      "id": "Vue",
+      "label": "Vue",
+      "count": 56,
+      "tabcoins": 149
     },
     {
-      "id": "C#",
-      "label": "C#",
-      "count": 158,
-      "tabcoins": 641
+      "id": "IA/LLM",
+      "label": "IA/LLM",
+      "count": 2872,
+      "tabcoins": 7666
     },
     {
-      "id": "FastAPI",
-      "label": "FastAPI",
-      "count": 21,
-      "tabcoins": 103
+      "id": "Next.js",
+      "label": "Next.js",
+      "count": 234,
+      "tabcoins": 760
     },
     {
-      "id": "Swift",
-      "label": "Swift",
-      "count": 24,
-      "tabcoins": 44
+      "id": "Linux",
+      "label": "Linux",
+      "count": 451,
+      "tabcoins": 1842
     },
     {
-      "id": "Copilot",
-      "label": "Copilot",
-      "count": 98,
-      "tabcoins": 313
+      "id": "Rust",
+      "label": "Rust",
+      "count": 272,
+      "tabcoins": 1380
+    },
+    {
+      "id": "Supabase",
+      "label": "Supabase",
+      "count": 42,
+      "tabcoins": 88
+    },
+    {
+      "id": "Claude",
+      "label": "Claude",
+      "count": 352,
+      "tabcoins": 738
+    },
+    {
+      "id": "Playwright",
+      "label": "Playwright",
+      "count": 8,
+      "tabcoins": 19
+    },
+    {
+      "id": "MySQL",
+      "label": "MySQL",
+      "count": 48,
+      "tabcoins": 195
+    },
+    {
+      "id": "SQL",
+      "label": "SQL",
+      "count": 105,
+      "tabcoins": 456
+    },
+    {
+      "id": "GitHub",
+      "label": "GitHub",
+      "count": 454,
+      "tabcoins": 2513
     },
     {
       "id": "PostgreSQL",
       "label": "PostgreSQL",
-      "count": 80,
-      "tabcoins": 552
+      "count": 97,
+      "tabcoins": 575
     },
     {
-      "id": "ESLint",
-      "label": "ESLint",
-      "count": 10,
-      "tabcoins": 29
+      "id": "Git",
+      "label": "Git",
+      "count": 210,
+      "tabcoins": 1106
     },
     {
-      "id": "VSCode",
-      "label": "VSCode",
-      "count": 140,
-      "tabcoins": 926
+      "id": "C#",
+      "label": "C#",
+      "count": 160,
+      "tabcoins": 623
+    },
+    {
+      "id": "Docker",
+      "label": "Docker",
+      "count": 170,
+      "tabcoins": 729
+    },
+    {
+      "id": "Flutter",
+      "label": "Flutter",
+      "count": 128,
+      "tabcoins": 377
+    },
+    {
+      "id": "React",
+      "label": "React",
+      "count": 420,
+      "tabcoins": 1383
     },
     {
       "id": "TypeScript",
       "label": "TypeScript",
-      "count": 195,
-      "tabcoins": 849
+      "count": 213,
+      "tabcoins": 862
+    },
+    {
+      "id": "Copilot",
+      "label": "Copilot",
+      "count": 108,
+      "tabcoins": 333
+    },
+    {
+      "id": "VSCode",
+      "label": "VSCode",
+      "count": 144,
+      "tabcoins": 930
+    },
+    {
+      "id": "Vercel",
+      "label": "Vercel",
+      "count": 63,
+      "tabcoins": 297
+    },
+    {
+      "id": "AWS",
+      "label": "AWS",
+      "count": 151,
+      "tabcoins": 356
+    },
+    {
+      "id": "ChatGPT",
+      "label": "ChatGPT",
+      "count": 479,
+      "tabcoins": 1295
+    },
+    {
+      "id": "Kubernetes",
+      "label": "Kubernetes",
+      "count": 33,
+      "tabcoins": 80
+    },
+    {
+      "id": "Firebase",
+      "label": "Firebase",
+      "count": 39,
+      "tabcoins": 102
+    },
+    {
+      "id": "WebAssembly",
+      "label": "WebAssembly",
+      "count": 22,
+      "tabcoins": 68
+    },
+    {
+      "id": "Serverless",
+      "label": "Serverless",
+      "count": 30,
+      "tabcoins": 65
+    },
+    {
+      "id": "Node.js",
+      "label": "Node.js",
+      "count": 264,
+      "tabcoins": 1353
+    },
+    {
+      "id": "GitLab",
+      "label": "GitLab",
+      "count": 17,
+      "tabcoins": 60
+    },
+    {
+      "id": "MongoDB",
+      "label": "MongoDB",
+      "count": 24,
+      "tabcoins": 80
+    },
+    {
+      "id": "JavaScript",
+      "label": "JavaScript",
+      "count": 513,
+      "tabcoins": 1968
+    },
+    {
+      "id": "Redis",
+      "label": "Redis",
+      "count": 37,
+      "tabcoins": 210
+    },
+    {
+      "id": "Kotlin",
+      "label": "Kotlin",
+      "count": 38,
+      "tabcoins": 55
+    },
+    {
+      "id": "PHP",
+      "label": "PHP",
+      "count": 240,
+      "tabcoins": 888
+    },
+    {
+      "id": "Elixir",
+      "label": "Elixir",
+      "count": 13,
+      "tabcoins": 45
+    },
+    {
+      "id": "Azure",
+      "label": "Azure",
+      "count": 47,
+      "tabcoins": 87
+    },
+    {
+      "id": "Java",
+      "label": "Java",
+      "count": 285,
+      "tabcoins": 775
+    },
+    {
+      "id": "C++",
+      "label": "C++",
+      "count": 93,
+      "tabcoins": 368
+    },
+    {
+      "id": "CI/CD",
+      "label": "CI/CD",
+      "count": 15,
+      "tabcoins": 104
     },
     {
       "id": "Angular",
       "label": "Angular",
       "count": 83,
-      "tabcoins": 276
+      "tabcoins": 264
     },
     {
-      "id": "Flutter",
-      "label": "Flutter",
-      "count": 116,
-      "tabcoins": 348
+      "id": "GCP",
+      "label": "GCP",
+      "count": 30,
+      "tabcoins": 92
     },
     {
-      "id": "SQL",
-      "label": "SQL",
-      "count": 94,
-      "tabcoins": 429
-    },
-    {
-      "id": "Django",
-      "label": "Django",
-      "count": 88,
-      "tabcoins": 270
-    },
-    {
-      "id": "React",
-      "label": "React",
-      "count": 498,
-      "tabcoins": 1683
-    },
-    {
-      "id": "Tailwind",
-      "label": "Tailwind",
-      "count": 45,
-      "tabcoins": 225
-    },
-    {
-      "id": "React Native",
-      "label": "React Native",
-      "count": 90,
-      "tabcoins": 281
-    },
-    {
-      "id": "Redis",
-      "label": "Redis",
-      "count": 36,
-      "tabcoins": 223
-    },
-    {
-      "id": "Terraform",
-      "label": "Terraform",
-      "count": 14,
-      "tabcoins": 52
-    },
-    {
-      "id": "Azure",
-      "label": "Azure",
-      "count": 42,
-      "tabcoins": 99
-    },
-    {
-      "id": "Microservices",
-      "label": "Microservices",
-      "count": 27,
-      "tabcoins": 90
-    },
-    {
-      "id": "Machine Learning",
-      "label": "Machine Learning",
-      "count": 35,
-      "tabcoins": 112
-    },
-    {
-      "id": "Figma",
-      "label": "Figma",
-      "count": 28,
-      "tabcoins": 90
-    },
-    {
-      "id": "Docker",
-      "label": "Docker",
-      "count": 142,
-      "tabcoins": 683
-    },
-    {
-      "id": "Vercel",
-      "label": "Vercel",
-      "count": 56,
-      "tabcoins": 302
+      "id": "DevOps",
+      "label": "DevOps",
+      "count": 43,
+      "tabcoins": 160
     },
     {
       "id": "Spring",
       "label": "Spring",
-      "count": 24,
-      "tabcoins": 106
+      "count": 28,
+      "tabcoins": 119
     },
     {
-      "id": "Vim/Neovim",
-      "label": "Vim/Neovim",
+      "id": "Blockchain",
+      "label": "Blockchain",
       "count": 42,
-      "tabcoins": 150
+      "tabcoins": 91
     },
     {
-      "id": "Deno",
-      "label": "Deno",
-      "count": 22,
-      "tabcoins": 97
+      "id": "Terraform",
+      "label": "Terraform",
+      "count": 16,
+      "tabcoins": 53
+    },
+    {
+      "id": "Vite",
+      "label": "Vite",
+      "count": 32,
+      "tabcoins": 79
+    },
+    {
+      "id": "Django",
+      "label": "Django",
+      "count": 92,
+      "tabcoins": 274
+    },
+    {
+      "id": "FastAPI",
+      "label": "FastAPI",
+      "count": 29,
+      "tabcoins": 113
+    },
+    {
+      "id": "Microservices",
+      "label": "Microservices",
+      "count": 44,
+      "tabcoins": 135
+    },
+    {
+      "id": "Flask",
+      "label": "Flask",
+      "count": 21,
+      "tabcoins": 75
+    },
+    {
+      "id": "Machine Learning",
+      "label": "Machine Learning",
+      "count": 36,
+      "tabcoins": 113
+    },
+    {
+      "id": "ESLint",
+      "label": "ESLint",
+      "count": 10,
+      "tabcoins": 25
+    },
+    {
+      "id": "Cypress",
+      "label": "Cypress",
+      "count": 3,
+      "tabcoins": 8
     },
     {
       "id": "GraphQL",
@@ -291,28 +339,52 @@
       "tabcoins": 43
     },
     {
-      "id": "Supabase",
-      "label": "Supabase",
-      "count": 27,
-      "tabcoins": 70
-    },
-    {
-      "id": "Kubernetes",
-      "label": "Kubernetes",
-      "count": 27,
-      "tabcoins": 72
-    },
-    {
-      "id": "C++",
-      "label": "C++",
+      "id": "React Native",
+      "label": "React Native",
       "count": 88,
-      "tabcoins": 367
+      "tabcoins": 277
     },
     {
-      "id": "Blockchain",
-      "label": "Blockchain",
+      "id": "gRPC",
+      "label": "gRPC",
+      "count": 3,
+      "tabcoins": 18
+    },
+    {
+      "id": "Deno",
+      "label": "Deno",
+      "count": 23,
+      "tabcoins": 99
+    },
+    {
+      "id": "Swift",
+      "label": "Swift",
+      "count": 26,
+      "tabcoins": 50
+    },
+    {
+      "id": "Tailwind",
+      "label": "Tailwind",
+      "count": 45,
+      "tabcoins": 224
+    },
+    {
+      "id": "Golang",
+      "label": "Golang",
+      "count": 48,
+      "tabcoins": 190
+    },
+    {
+      "id": "Figma",
+      "label": "Figma",
+      "count": 25,
+      "tabcoins": 83
+    },
+    {
+      "id": "Vim/Neovim",
+      "label": "Vim/Neovim",
       "count": 41,
-      "tabcoins": 90
+      "tabcoins": 148
     },
     {
       "id": "Ruby",
@@ -321,34 +393,10 @@
       "tabcoins": 91
     },
     {
-      "id": "MongoDB",
-      "label": "MongoDB",
-      "count": 22,
-      "tabcoins": 77
-    },
-    {
       "id": "Vitest",
       "label": "Vitest",
       "count": 2,
       "tabcoins": 2
-    },
-    {
-      "id": "NoSQL",
-      "label": "NoSQL",
-      "count": 12,
-      "tabcoins": 48
-    },
-    {
-      "id": "MySQL",
-      "label": "MySQL",
-      "count": 43,
-      "tabcoins": 186
-    },
-    {
-      "id": "Vite",
-      "label": "Vite",
-      "count": 31,
-      "tabcoins": 78
     },
     {
       "id": "Web3",
@@ -357,28 +405,10 @@
       "tabcoins": 55
     },
     {
-      "id": "Firebase",
-      "label": "Firebase",
-      "count": 33,
-      "tabcoins": 95
-    },
-    {
-      "id": "GCP",
-      "label": "GCP",
-      "count": 25,
-      "tabcoins": 98
-    },
-    {
-      "id": "Kotlin",
-      "label": "Kotlin",
-      "count": 34,
+      "id": "NoSQL",
+      "label": "NoSQL",
+      "count": 11,
       "tabcoins": 47
-    },
-    {
-      "id": "Vue",
-      "label": "Vue",
-      "count": 56,
-      "tabcoins": 156
     },
     {
       "id": "Svelte",
@@ -387,47 +417,352 @@
       "tabcoins": 52
     },
     {
-      "id": "Elixir",
-      "label": "Elixir",
-      "count": 11,
-      "tabcoins": 42
-    },
-    {
-      "id": "GitLab",
-      "label": "GitLab",
-      "count": 12,
-      "tabcoins": 68
-    },
-    {
-      "id": "Flask",
-      "label": "Flask",
-      "count": 18,
-      "tabcoins": 71
-    },
-    {
-      "id": "gRPC",
-      "label": "gRPC",
-      "count": 2,
-      "tabcoins": 14
-    },
-    {
-      "id": "Cypress",
-      "label": "Cypress",
-      "count": 2,
-      "tabcoins": 7
-    },
-    {
       "id": "Webpack",
       "label": "Webpack",
-      "count": 7,
-      "tabcoins": 34
+      "count": 6,
+      "tabcoins": 29
     }
   ],
   "edges": [
     {
+      "source": "Laravel",
+      "target": "Vue",
+      "weight": 3
+    },
+    {
+      "source": "Next.js",
+      "target": "Supabase",
+      "weight": 12
+    },
+    {
+      "source": "IA/LLM",
+      "target": "Playwright",
+      "weight": 4
+    },
+    {
       "source": "Claude",
       "target": "IA/LLM",
-      "weight": 41
+      "weight": 68
+    },
+    {
+      "source": "MySQL",
+      "target": "SQL",
+      "weight": 4
+    },
+    {
+      "source": "Git",
+      "target": "Linux",
+      "weight": 5
+    },
+    {
+      "source": "Linux",
+      "target": "Python",
+      "weight": 5
+    },
+    {
+      "source": "C#",
+      "target": "Linux",
+      "weight": 4
+    },
+    {
+      "source": "C#",
+      "target": "Python",
+      "weight": 4
+    },
+    {
+      "source": "Docker",
+      "target": "IA/LLM",
+      "weight": 2
+    },
+    {
+      "source": "IA/LLM",
+      "target": "Linux",
+      "weight": 24
+    },
+    {
+      "source": "Claude",
+      "target": "Copilot",
+      "weight": 2
+    },
+    {
+      "source": "Claude",
+      "target": "VSCode",
+      "weight": 2
+    },
+    {
+      "source": "Copilot",
+      "target": "VSCode",
+      "weight": 4
+    },
+    {
+      "source": "IA/LLM",
+      "target": "Vercel",
+      "weight": 4
+    },
+    {
+      "source": "Linux",
+      "target": "Rust",
+      "weight": 12
+    },
+    {
+      "source": "IA/LLM",
+      "target": "Rust",
+      "weight": 11
+    },
+    {
+      "source": "Rust",
+      "target": "WebAssembly",
+      "weight": 5
+    },
+    {
+      "source": "IA/LLM",
+      "target": "React",
+      "weight": 11
+    },
+    {
+      "source": "IA/LLM",
+      "target": "Supabase",
+      "weight": 5
+    },
+    {
+      "source": "React",
+      "target": "Supabase",
+      "weight": 2
+    },
+    {
+      "source": "Claude",
+      "target": "Rust",
+      "weight": 3
+    },
+    {
+      "source": "Node.js",
+      "target": "TypeScript",
+      "weight": 23
+    },
+    {
+      "source": "GitHub",
+      "target": "IA/LLM",
+      "weight": 20
+    },
+    {
+      "source": "PostgreSQL",
+      "target": "React",
+      "weight": 2
+    },
+    {
+      "source": "IA/LLM",
+      "target": "SQL",
+      "weight": 5
+    },
+    {
+      "source": "Git",
+      "target": "Node.js",
+      "weight": 2
+    },
+    {
+      "source": "IA/LLM",
+      "target": "Python",
+      "weight": 25
+    },
+    {
+      "source": "Git",
+      "target": "IA/LLM",
+      "weight": 9
+    },
+    {
+      "source": "Node.js",
+      "target": "Python",
+      "weight": 9
+    },
+    {
+      "source": "GitHub",
+      "target": "Python",
+      "weight": 5
+    },
+    {
+      "source": "Docker",
+      "target": "Linux",
+      "weight": 7
+    },
+    {
+      "source": "CI/CD",
+      "target": "Firebase",
+      "weight": 2
+    },
+    {
+      "source": "AWS",
+      "target": "IA/LLM",
+      "weight": 12
+    },
+    {
+      "source": "Supabase",
+      "target": "Vercel",
+      "weight": 2
+    },
+    {
+      "source": "Claude",
+      "target": "Git",
+      "weight": 2
+    },
+    {
+      "source": "Docker",
+      "target": "Git",
+      "weight": 2
+    },
+    {
+      "source": "Playwright",
+      "target": "Python",
+      "weight": 2
+    },
+    {
+      "source": "Docker",
+      "target": "PostgreSQL",
+      "weight": 6
+    },
+    {
+      "source": "Docker",
+      "target": "Node.js",
+      "weight": 5
+    },
+    {
+      "source": "React",
+      "target": "TypeScript",
+      "weight": 18
+    },
+    {
+      "source": "AWS",
+      "target": "GCP",
+      "weight": 11
+    },
+    {
+      "source": "IA/LLM",
+      "target": "JavaScript",
+      "weight": 3
+    },
+    {
+      "source": "Laravel",
+      "target": "PHP",
+      "weight": 15
+    },
+    {
+      "source": "PHP",
+      "target": "Rust",
+      "weight": 5
+    },
+    {
+      "source": "Azure",
+      "target": "DevOps",
+      "weight": 5
+    },
+    {
+      "source": "C++",
+      "target": "Rust",
+      "weight": 11
+    },
+    {
+      "source": "Firebase",
+      "target": "React",
+      "weight": 7
+    },
+    {
+      "source": "Next.js",
+      "target": "Redis",
+      "weight": 3
+    },
+    {
+      "source": "Claude",
+      "target": "GitHub",
+      "weight": 4
+    },
+    {
+      "source": "AWS",
+      "target": "Terraform",
+      "weight": 6
+    },
+    {
+      "source": "Next.js",
+      "target": "PostgreSQL",
+      "weight": 2
+    },
+    {
+      "source": "PostgreSQL",
+      "target": "Redis",
+      "weight": 3
+    },
+    {
+      "source": "PostgreSQL",
+      "target": "Python",
+      "weight": 3
+    },
+    {
+      "source": "Rust",
+      "target": "TypeScript",
+      "weight": 6
+    },
+    {
+      "source": "AWS",
+      "target": "Azure",
+      "weight": 7
+    },
+    {
+      "source": "Azure",
+      "target": "GCP",
+      "weight": 7
+    },
+    {
+      "source": "Node.js",
+      "target": "PHP",
+      "weight": 5
+    },
+    {
+      "source": "FastAPI",
+      "target": "Python",
+      "weight": 7
+    },
+    {
+      "source": "Flutter",
+      "target": "Rust",
+      "weight": 2
+    },
+    {
+      "source": "Java",
+      "target": "React",
+      "weight": 4
+    },
+    {
+      "source": "IA/LLM",
+      "target": "Java",
+      "weight": 8
+    },
+    {
+      "source": "Flask",
+      "target": "Python",
+      "weight": 4
+    },
+    {
+      "source": "AWS",
+      "target": "TypeScript",
+      "weight": 2
+    },
+    {
+      "source": "IA/LLM",
+      "target": "Next.js",
+      "weight": 6
+    },
+    {
+      "source": "Docker",
+      "target": "Kubernetes",
+      "weight": 5
+    },
+    {
+      "source": "IA/LLM",
+      "target": "Machine Learning",
+      "weight": 4
+    },
+    {
+      "source": "IA/LLM",
+      "target": "Node.js",
+      "weight": 4
     },
     {
       "source": "IA/LLM",
@@ -435,34 +770,99 @@
       "weight": 4
     },
     {
-      "source": "IA/LLM",
-      "target": "Linux",
-      "weight": 16
+      "source": "ChatGPT",
+      "target": "Copilot",
+      "weight": 4
     },
     {
-      "source": "IA/LLM",
-      "target": "Next.js",
+      "source": "Git",
+      "target": "GitHub",
+      "weight": 33
+    },
+    {
+      "source": "Copilot",
+      "target": "GitHub",
+      "weight": 49
+    },
+    {
+      "source": "GitHub",
+      "target": "VSCode",
+      "weight": 9
+    },
+    {
+      "source": "Next.js",
+      "target": "Vercel",
       "weight": 4
     },
     {
       "source": "IA/LLM",
-      "target": "Python",
-      "weight": 18
+      "target": "PostgreSQL",
+      "weight": 2
     },
     {
-      "source": "AWS",
-      "target": "IA/LLM",
-      "weight": 7
+      "source": "PostgreSQL",
+      "target": "SQL",
+      "weight": 3
+    },
+    {
+      "source": "MySQL",
+      "target": "PostgreSQL",
+      "weight": 4
+    },
+    {
+      "source": "Python",
+      "target": "SQL",
+      "weight": 6
+    },
+    {
+      "source": "JavaScript",
+      "target": "Python",
+      "weight": 17
     },
     {
       "source": "IA/LLM",
-      "target": "Node.js",
+      "target": "TypeScript",
+      "weight": 4
+    },
+    {
+      "source": "Django",
+      "target": "React",
       "weight": 3
+    },
+    {
+      "source": "Copilot",
+      "target": "IA/LLM",
+      "weight": 9
+    },
+    {
+      "source": "Java",
+      "target": "Spring",
+      "weight": 7
+    },
+    {
+      "source": "Linux",
+      "target": "Swift",
+      "weight": 2
     },
     {
       "source": "ChatGPT",
       "target": "IA/LLM",
-      "weight": 34
+      "weight": 39
+    },
+    {
+      "source": "Microservices",
+      "target": "Spring",
+      "weight": 3
+    },
+    {
+      "source": "MySQL",
+      "target": "PHP",
+      "weight": 9
+    },
+    {
+      "source": "Kotlin",
+      "target": "Swift",
+      "weight": 4
     },
     {
       "source": "ChatGPT",
@@ -472,7 +872,7 @@
     {
       "source": "Java",
       "target": "Python",
-      "weight": 17
+      "weight": 16
     },
     {
       "source": "Python",
@@ -485,39 +885,14 @@
       "weight": 2
     },
     {
-      "source": "Git",
-      "target": "GitHub",
-      "weight": 34
-    },
-    {
-      "source": "React",
-      "target": "React Native",
-      "weight": 90
-    },
-    {
-      "source": "IA/LLM",
-      "target": "React",
-      "weight": 12
-    },
-    {
-      "source": "Git",
-      "target": "IA/LLM",
-      "weight": 4
-    },
-    {
-      "source": "IA/LLM",
-      "target": "Java",
-      "weight": 8
+      "source": "Microservices",
+      "target": "Node.js",
+      "weight": 3
     },
     {
       "source": "JavaScript",
       "target": "TypeScript",
-      "weight": 18
-    },
-    {
-      "source": "Linux",
-      "target": "Rust",
-      "weight": 9
+      "weight": 14
     },
     {
       "source": "React",
@@ -525,34 +900,19 @@
       "weight": 3
     },
     {
-      "source": "IA/LLM",
-      "target": "Rust",
-      "weight": 4
-    },
-    {
-      "source": "Node.js",
-      "target": "TypeScript",
-      "weight": 22
-    },
-    {
       "source": "Next.js",
       "target": "React",
-      "weight": 25
+      "weight": 23
     },
     {
       "source": "ChatGPT",
       "target": "React",
-      "weight": 4
+      "weight": 2
     },
     {
       "source": "React",
       "target": "Spring",
       "weight": 2
-    },
-    {
-      "source": "IA/LLM",
-      "target": "Playwright",
-      "weight": 3
     },
     {
       "source": "VSCode",
@@ -565,53 +925,13 @@
       "weight": 2
     },
     {
-      "source": "Copilot",
-      "target": "GitHub",
-      "weight": 49
-    },
-    {
       "source": "Tailwind",
-      "target": "TypeScript",
-      "weight": 2
-    },
-    {
-      "source": "Claude",
-      "target": "Rust",
-      "weight": 2
-    },
-    {
-      "source": "IA/LLM",
-      "target": "Machine Learning",
-      "weight": 3
-    },
-    {
-      "source": "Next.js",
-      "target": "Supabase",
-      "weight": 5
-    },
-    {
-      "source": "Laravel",
-      "target": "PHP",
-      "weight": 15
-    },
-    {
-      "source": "SQL",
       "target": "TypeScript",
       "weight": 2
     },
     {
       "source": "C++",
       "target": "IA/LLM",
-      "weight": 3
-    },
-    {
-      "source": "PHP",
-      "target": "Rust",
-      "weight": 5
-    },
-    {
-      "source": "IA/LLM",
-      "target": "TypeScript",
       "weight": 2
     },
     {
@@ -620,29 +940,14 @@
       "weight": 2
     },
     {
-      "source": "Docker",
-      "target": "Kubernetes",
-      "weight": 4
-    },
-    {
-      "source": "Rust",
-      "target": "WebAssembly",
-      "weight": 4
-    },
-    {
       "source": "CI/CD",
       "target": "GitHub",
       "weight": 9
     },
     {
       "source": "GitHub",
-      "target": "React",
-      "weight": 10
-    },
-    {
-      "source": "GitHub",
       "target": "React Native",
-      "weight": 3
+      "weight": 2
     },
     {
       "source": "IA/LLM",
@@ -657,17 +962,22 @@
     {
       "source": "Node.js",
       "target": "React",
+      "weight": 10
+    },
+    {
+      "source": "C#",
+      "target": "Java",
       "weight": 12
     },
     {
       "source": "C#",
-      "target": "Python",
+      "target": "Ruby",
       "weight": 4
     },
     {
-      "source": "PHP",
-      "target": "Python",
-      "weight": 8
+      "source": "C#",
+      "target": "PHP",
+      "weight": 2
     },
     {
       "source": "Python",
@@ -675,14 +985,9 @@
       "weight": 2
     },
     {
-      "source": "C#",
-      "target": "Java",
-      "weight": 13
-    },
-    {
-      "source": "Java",
-      "target": "PHP",
-      "weight": 5
+      "source": "PHP",
+      "target": "Python",
+      "weight": 4
     },
     {
       "source": "Java",
@@ -690,34 +995,14 @@
       "weight": 4
     },
     {
-      "source": "C#",
+      "source": "Java",
       "target": "PHP",
-      "weight": 3
-    },
-    {
-      "source": "C#",
-      "target": "Ruby",
       "weight": 4
     },
     {
       "source": "PHP",
       "target": "Ruby",
       "weight": 2
-    },
-    {
-      "source": "Copilot",
-      "target": "IA/LLM",
-      "weight": 9
-    },
-    {
-      "source": "ChatGPT",
-      "target": "Copilot",
-      "weight": 3
-    },
-    {
-      "source": "GitHub",
-      "target": "VSCode",
-      "weight": 10
     },
     {
       "source": "C#",
@@ -737,36 +1022,21 @@
     {
       "source": "Python",
       "target": "React",
-      "weight": 5
+      "weight": 3
     },
     {
       "source": "Node.js",
       "target": "Redis",
-      "weight": 7
+      "weight": 6
     },
     {
       "source": "Node.js",
       "target": "SQL",
-      "weight": 4
+      "weight": 3
     },
     {
       "source": "Redis",
       "target": "SQL",
-      "weight": 3
-    },
-    {
-      "source": "IA/LLM",
-      "target": "Supabase",
-      "weight": 3
-    },
-    {
-      "source": "NoSQL",
-      "target": "SQL",
-      "weight": 5
-    },
-    {
-      "source": "Claude",
-      "target": "GitHub",
       "weight": 2
     },
     {
@@ -782,31 +1052,11 @@
     {
       "source": "C#",
       "target": "Node.js",
-      "weight": 4
-    },
-    {
-      "source": "GitHub",
-      "target": "IA/LLM",
-      "weight": 13
-    },
-    {
-      "source": "Figma",
-      "target": "IA/LLM",
-      "weight": 2
+      "weight": 3
     },
     {
       "source": "Next.js",
       "target": "PHP",
-      "weight": 2
-    },
-    {
-      "source": "Copilot",
-      "target": "VSCode",
-      "weight": 2
-    },
-    {
-      "source": "JavaScript",
-      "target": "PostgreSQL",
       "weight": 2
     },
     {
@@ -816,18 +1066,13 @@
     },
     {
       "source": "JavaScript",
-      "target": "Python",
-      "weight": 18
+      "target": "PostgreSQL",
+      "weight": 2
     },
     {
-      "source": "IA/LLM",
-      "target": "JavaScript",
-      "weight": 3
-    },
-    {
-      "source": "IA/LLM",
+      "source": "NoSQL",
       "target": "SQL",
-      "weight": 3
+      "weight": 4
     },
     {
       "source": "MySQL",
@@ -836,38 +1081,13 @@
     },
     {
       "source": "Docker",
-      "target": "Linux",
-      "weight": 4
-    },
-    {
-      "source": "Docker",
       "target": "Next.js",
       "weight": 3
-    },
-    {
-      "source": "GitHub",
-      "target": "Next.js",
-      "weight": 4
     },
     {
       "source": "Docker",
       "target": "GitHub",
       "weight": 7
-    },
-    {
-      "source": "PostgreSQL",
-      "target": "Redis",
-      "weight": 2
-    },
-    {
-      "source": "PostgreSQL",
-      "target": "SQL",
-      "weight": 2
-    },
-    {
-      "source": "AWS",
-      "target": "GCP",
-      "weight": 8
     },
     {
       "source": "IA/LLM",
@@ -885,39 +1105,9 @@
       "weight": 3
     },
     {
-      "source": "React",
-      "target": "TypeScript",
-      "weight": 21
-    },
-    {
-      "source": "Java",
-      "target": "React",
-      "weight": 4
-    },
-    {
       "source": "JavaScript",
       "target": "WebAssembly",
-      "weight": 5
-    },
-    {
-      "source": "Flutter",
-      "target": "React",
-      "weight": 10
-    },
-    {
-      "source": "AWS",
-      "target": "Docker",
       "weight": 3
-    },
-    {
-      "source": "CI/CD",
-      "target": "Docker",
-      "weight": 2
-    },
-    {
-      "source": "AWS",
-      "target": "Kubernetes",
-      "weight": 2
     },
     {
       "source": "DevOps",
@@ -927,7 +1117,22 @@
     {
       "source": "AWS",
       "target": "DevOps",
+      "weight": 2
+    },
+    {
+      "source": "CI/CD",
+      "target": "Docker",
+      "weight": 2
+    },
+    {
+      "source": "AWS",
+      "target": "Docker",
       "weight": 3
+    },
+    {
+      "source": "AWS",
+      "target": "Kubernetes",
+      "weight": 2
     },
     {
       "source": "IA/LLM",
@@ -947,7 +1152,7 @@
     {
       "source": "Java",
       "target": "JavaScript",
-      "weight": 11
+      "weight": 10
     },
     {
       "source": "Java",
@@ -975,19 +1180,24 @@
       "weight": 2
     },
     {
-      "source": "Golang",
-      "target": "Node.js",
-      "weight": 2
+      "source": "GitHub",
+      "target": "React",
+      "weight": 5
     },
     {
       "source": "AWS",
       "target": "Serverless",
-      "weight": 8
+      "weight": 7
     },
     {
       "source": "Python",
       "target": "Rust",
-      "weight": 6
+      "weight": 5
+    },
+    {
+      "source": "Node.js",
+      "target": "PostgreSQL",
+      "weight": 2
     },
     {
       "source": "PostgreSQL",
@@ -996,18 +1206,8 @@
     },
     {
       "source": "Node.js",
-      "target": "PostgreSQL",
+      "target": "Rust",
       "weight": 2
-    },
-    {
-      "source": "C++",
-      "target": "Rust",
-      "weight": 10
-    },
-    {
-      "source": "Node.js",
-      "target": "Rust",
-      "weight": 3
     },
     {
       "source": "Django",
@@ -1020,11 +1220,6 @@
       "weight": 4
     },
     {
-      "source": "GitHub",
-      "target": "SQL",
-      "weight": 3
-    },
-    {
       "source": "Django",
       "target": "Next.js",
       "weight": 2
@@ -1035,29 +1230,14 @@
       "weight": 3
     },
     {
-      "source": "Next.js",
-      "target": "Vercel",
-      "weight": 3
-    },
-    {
       "source": "Rust",
       "target": "Svelte",
       "weight": 2
     },
     {
-      "source": "MySQL",
-      "target": "PostgreSQL",
-      "weight": 3
-    },
-    {
       "source": "IA/LLM",
       "target": "Tailwind",
       "weight": 3
-    },
-    {
-      "source": "Linux",
-      "target": "Python",
-      "weight": 4
     },
     {
       "source": "Django",
@@ -1068,16 +1248,6 @@
       "source": "PostgreSQL",
       "target": "Supabase",
       "weight": 2
-    },
-    {
-      "source": "Flutter",
-      "target": "React Native",
-      "weight": 6
-    },
-    {
-      "source": "FastAPI",
-      "target": "Python",
-      "weight": 5
     },
     {
       "source": "AWS",
@@ -1092,27 +1262,17 @@
     {
       "source": "GitHub",
       "target": "Node.js",
-      "weight": 5
-    },
-    {
-      "source": "Node.js",
-      "target": "Python",
-      "weight": 9
+      "weight": 3
     },
     {
       "source": "GitHub",
       "target": "TypeScript",
-      "weight": 5
+      "weight": 3
     },
     {
       "source": "MongoDB",
       "target": "Node.js",
       "weight": 3
-    },
-    {
-      "source": "Angular",
-      "target": "React",
-      "weight": 19
     },
     {
       "source": "GitHub",
@@ -1125,38 +1285,23 @@
       "weight": 2
     },
     {
-      "source": "Azure",
-      "target": "GitHub",
-      "weight": 2
-    },
-    {
-      "source": "Kotlin",
-      "target": "Swift",
-      "weight": 3
-    },
-    {
       "source": "React",
       "target": "Svelte",
       "weight": 4
     },
     {
-      "source": "AWS",
-      "target": "Azure",
-      "weight": 7
+      "source": "React",
+      "target": "React Native",
+      "weight": 3
     },
     {
-      "source": "Azure",
-      "target": "GCP",
-      "weight": 6
+      "source": "Flutter",
+      "target": "React Native",
+      "weight": 5
     },
     {
-      "source": "Node.js",
-      "target": "PHP",
-      "weight": 6
-    },
-    {
-      "source": "Redis",
-      "target": "TypeScript",
+      "source": "CI/CD",
+      "target": "Flutter",
       "weight": 2
     },
     {
@@ -1165,19 +1310,9 @@
       "weight": 3
     },
     {
-      "source": "CI/CD",
-      "target": "Flutter",
-      "weight": 2
-    },
-    {
       "source": "AWS",
       "target": "PostgreSQL",
       "weight": 2
-    },
-    {
-      "source": "Docker",
-      "target": "PostgreSQL",
-      "weight": 4
     },
     {
       "source": "Deno",
@@ -1190,9 +1325,9 @@
       "weight": 4
     },
     {
-      "source": "Python",
-      "target": "SQL",
-      "weight": 6
+      "source": "Tailwind",
+      "target": "Vite",
+      "weight": 4
     },
     {
       "source": "React",
@@ -1200,24 +1335,19 @@
       "weight": 6
     },
     {
-      "source": "Tailwind",
-      "target": "Vite",
-      "weight": 4
-    },
-    {
       "source": "JavaScript",
       "target": "Rust",
-      "weight": 4
-    },
-    {
-      "source": "AWS",
-      "target": "Terraform",
-      "weight": 5
+      "weight": 3
     },
     {
       "source": "ChatGPT",
       "target": "Node.js",
       "weight": 4
+    },
+    {
+      "source": "Angular",
+      "target": "React",
+      "weight": 17
     },
     {
       "source": "Angular",
@@ -1230,11 +1360,6 @@
       "weight": 2
     },
     {
-      "source": "Azure",
-      "target": "DevOps",
-      "weight": 5
-    },
-    {
       "source": "AWS",
       "target": "Next.js",
       "weight": 2
@@ -1245,19 +1370,14 @@
       "weight": 5
     },
     {
-      "source": "Git",
-      "target": "SQL",
-      "weight": 2
-    },
-    {
       "source": "Serverless",
       "target": "TypeScript",
-      "weight": 4
+      "weight": 3
     },
     {
       "source": "React Native",
       "target": "TypeScript",
-      "weight": 4
+      "weight": 3
     },
     {
       "source": "Angular",
@@ -1267,7 +1387,7 @@
     {
       "source": "C++",
       "target": "Python",
-      "weight": 5
+      "weight": 4
     },
     {
       "source": "Flutter",
@@ -1287,17 +1407,12 @@
     {
       "source": "Angular",
       "target": "Node.js",
-      "weight": 3
+      "weight": 2
     },
     {
       "source": "Node.js",
       "target": "Vercel",
       "weight": 3
-    },
-    {
-      "source": "Django",
-      "target": "React",
-      "weight": 2
     },
     {
       "source": "ChatGPT",
@@ -1307,22 +1422,12 @@
     {
       "source": "C++",
       "target": "Java",
-      "weight": 4
-    },
-    {
-      "source": "C#",
-      "target": "JavaScript",
       "weight": 3
-    },
-    {
-      "source": "Java",
-      "target": "Spring",
-      "weight": 6
     },
     {
       "source": "JavaScript",
       "target": "PHP",
-      "weight": 9
+      "weight": 7
     },
     {
       "source": "Docker",
@@ -1330,39 +1435,19 @@
       "weight": 3
     },
     {
-      "source": "Docker",
-      "target": "Node.js",
-      "weight": 4
-    },
-    {
       "source": "GitHub",
       "target": "JavaScript",
-      "weight": 7
-    },
-    {
-      "source": "GitHub",
-      "target": "Python",
-      "weight": 6
+      "weight": 2
     },
     {
       "source": "JavaScript",
       "target": "Node.js",
-      "weight": 10
-    },
-    {
-      "source": "React",
-      "target": "Serverless",
-      "weight": 2
+      "weight": 5
     },
     {
       "source": "PostgreSQL",
       "target": "Vercel",
       "weight": 3
-    },
-    {
-      "source": "Git",
-      "target": "Node.js",
-      "weight": 2
     },
     {
       "source": "Node.js",
@@ -1371,16 +1456,6 @@
     },
     {
       "source": "Git",
-      "target": "VSCode",
-      "weight": 2
-    },
-    {
-      "source": "MySQL",
-      "target": "PHP",
-      "weight": 8
-    },
-    {
-      "source": "TypeScript",
       "target": "VSCode",
       "weight": 2
     },
@@ -1392,7 +1467,7 @@
     {
       "source": "Next.js",
       "target": "TypeScript",
-      "weight": 8
+      "weight": 6
     },
     {
       "source": "AWS",
@@ -1402,7 +1477,7 @@
     {
       "source": "AWS",
       "target": "GitHub",
-      "weight": 5
+      "weight": 4
     },
     {
       "source": "Next.js",
@@ -1415,11 +1490,6 @@
       "weight": 2
     },
     {
-      "source": "GCP",
-      "target": "Serverless",
-      "weight": 2
-    },
-    {
       "source": "Azure",
       "target": "Linux",
       "weight": 2
@@ -1427,7 +1497,7 @@
     {
       "source": "Java",
       "target": "Node.js",
-      "weight": 3
+      "weight": 2
     },
     {
       "source": "Node.js",
@@ -1435,14 +1505,9 @@
       "weight": 2
     },
     {
-      "source": "Rust",
-      "target": "TypeScript",
-      "weight": 4
-    },
-    {
       "source": "JavaScript",
       "target": "React",
-      "weight": 11
+      "weight": 7
     },
     {
       "source": "JavaScript",
@@ -1450,44 +1515,19 @@
       "weight": 2
     },
     {
-      "source": "C#",
-      "target": "GitHub",
-      "weight": 2
-    },
-    {
       "source": "Next.js",
       "target": "Node.js",
-      "weight": 4
-    },
-    {
-      "source": "Git",
-      "target": "Linux",
       "weight": 3
-    },
-    {
-      "source": "GitHub",
-      "target": "Redis",
-      "weight": 2
     },
     {
       "source": "Angular",
       "target": "Java",
-      "weight": 3
+      "weight": 2
     },
     {
       "source": "Deno",
       "target": "Node.js",
       "weight": 5
-    },
-    {
-      "source": "Firebase",
-      "target": "React",
-      "weight": 5
-    },
-    {
-      "source": "Azure",
-      "target": "Python",
-      "weight": 2
     },
     {
       "source": "Java",
@@ -1500,24 +1540,19 @@
       "weight": 2
     },
     {
+      "source": "Azure",
+      "target": "Python",
+      "weight": 2
+    },
+    {
       "source": "AWS",
       "target": "Linux",
       "weight": 2
     },
     {
-      "source": "C#",
-      "target": "Linux",
-      "weight": 3
-    },
-    {
-      "source": "Laravel",
-      "target": "Vue",
-      "weight": 3
-    },
-    {
       "source": "Serverless",
       "target": "Vercel",
-      "weight": 4
+      "weight": 3
     },
     {
       "source": "Vercel",
@@ -1535,16 +1570,6 @@
       "weight": 3
     },
     {
-      "source": "C#",
-      "target": "C++",
-      "weight": 2
-    },
-    {
-      "source": "DevOps",
-      "target": "GitHub",
-      "weight": 2
-    },
-    {
       "source": "Docker",
       "target": "MySQL",
       "weight": 3
@@ -1553,11 +1578,6 @@
       "source": "Vercel",
       "target": "Vite",
       "weight": 3
-    },
-    {
-      "source": "Golang",
-      "target": "Rust",
-      "weight": 2
     },
     {
       "source": "Firebase",
@@ -1570,6 +1590,11 @@
       "weight": 2
     },
     {
+      "source": "ChatGPT",
+      "target": "Python",
+      "weight": 5
+    },
+    {
       "source": "Java",
       "target": "Kotlin",
       "weight": 2
@@ -1578,21 +1603,6 @@
       "source": "Angular",
       "target": "TypeScript",
       "weight": 3
-    },
-    {
-      "source": "Flask",
-      "target": "Python",
-      "weight": 2
-    },
-    {
-      "source": "ChatGPT",
-      "target": "Python",
-      "weight": 4
-    },
-    {
-      "source": "GitHub",
-      "target": "Golang",
-      "weight": 2
     },
     {
       "source": "ChatGPT",
@@ -1610,14 +1620,9 @@
       "weight": 2
     },
     {
-      "source": "GitHub",
-      "target": "Rust",
-      "weight": 2
-    },
-    {
-      "source": "Next.js",
-      "target": "Redis",
-      "weight": 2
+      "source": "Flutter",
+      "target": "React",
+      "weight": 3
     },
     {
       "source": "Laravel",
@@ -1625,194 +1630,124 @@
       "weight": 2
     },
     {
-      "source": "PHP",
-      "target": "React",
-      "weight": 2
-    },
-    {
-      "source": "PHP",
-      "target": "TypeScript",
-      "weight": 2
-    },
-    {
-      "source": "TypeScript",
-      "target": "Vue",
-      "weight": 2
-    },
-    {
-      "source": "MySQL",
-      "target": "SQL",
-      "weight": 2
-    },
-    {
       "source": "JavaScript",
       "target": "Vue",
-      "weight": 5
-    },
-    {
-      "source": "JavaScript",
-      "target": "VSCode",
-      "weight": 2
-    },
-    {
-      "source": "GitHub",
-      "target": "PHP",
       "weight": 3
-    },
-    {
-      "source": "Vue",
-      "target": "Webpack",
-      "weight": 2
     },
     {
       "source": "Vercel",
       "target": "Webpack",
       "weight": 2
-    },
-    {
-      "source": "PHP",
-      "target": "WebAssembly",
-      "weight": 2
-    },
-    {
-      "source": "Golang",
-      "target": "JavaScript",
-      "weight": 2
-    },
-    {
-      "source": "GitHub",
-      "target": "Serverless",
-      "weight": 2
-    },
-    {
-      "source": "Git",
-      "target": "JavaScript",
-      "weight": 2
-    },
-    {
-      "source": "Git",
-      "target": "React",
-      "weight": 2
-    },
-    {
-      "source": "Node.js",
-      "target": "Vue",
-      "weight": 2
-    },
-    {
-      "source": "Python",
-      "target": "WebAssembly",
-      "weight": 2
     }
   ],
   "trending": [
     {
-      "label": "JavaScript",
+      "label": "Docker",
+      "recentCount": 14,
+      "previousCount": 1,
+      "growthPct": 1300
+    },
+    {
+      "label": "Supabase",
+      "recentCount": 7,
+      "previousCount": 1,
+      "growthPct": 600
+    },
+    {
+      "label": "Flutter",
+      "recentCount": 5,
+      "previousCount": 1,
+      "growthPct": 400
+    },
+    {
+      "label": "VSCode",
+      "recentCount": 4,
+      "previousCount": 1,
+      "growthPct": 300
+    },
+    {
+      "label": "Python",
+      "recentCount": 31,
+      "previousCount": 8,
+      "growthPct": 288
+    },
+    {
+      "label": "AWS",
+      "recentCount": 11,
+      "previousCount": 3,
+      "growthPct": 267
+    },
+    {
+      "label": "FastAPI",
+      "recentCount": 7,
+      "previousCount": 2,
+      "growthPct": 250
+    },
+    {
+      "label": "Laravel",
+      "recentCount": 3,
+      "previousCount": 1,
+      "growthPct": 200
+    },
+    {
+      "label": "Next.js",
+      "recentCount": 15,
+      "previousCount": 5,
+      "growthPct": 200
+    },
+    {
+      "label": "Terraform",
+      "recentCount": 3,
+      "previousCount": 1,
+      "growthPct": 200
+    },
+    {
+      "label": "Claude",
+      "recentCount": 77,
+      "previousCount": 37,
+      "growthPct": 108
+    },
+    {
+      "label": "Firebase",
+      "recentCount": 4,
+      "previousCount": 0,
+      "growthPct": 100
+    },
+    {
+      "label": "WebAssembly",
+      "recentCount": 4,
+      "previousCount": 2,
+      "growthPct": 100
+    },
+    {
+      "label": "Node.js",
       "recentCount": 8,
       "previousCount": 4,
       "growthPct": 100
     },
     {
-      "label": "Rust",
-      "recentCount": 15,
-      "previousCount": 15,
-      "growthPct": 0
-    },
-    {
-      "label": "React Native",
+      "label": "Redis",
       "recentCount": 2,
-      "previousCount": 2,
-      "growthPct": 0
-    },
-    {
-      "label": "ChatGPT",
-      "recentCount": 9,
-      "previousCount": 10,
-      "growthPct": -10
-    },
-    {
-      "label": "Java",
-      "recentCount": 6,
-      "previousCount": 8,
-      "growthPct": -25
-    },
-    {
-      "label": "GitHub",
-      "recentCount": 13,
-      "previousCount": 18,
-      "growthPct": -28
-    },
-    {
-      "label": "Git",
-      "recentCount": 5,
-      "previousCount": 7,
-      "growthPct": -29
-    },
-    {
-      "label": "PHP",
-      "recentCount": 4,
-      "previousCount": 6,
-      "growthPct": -33
-    },
-    {
-      "label": "TypeScript",
-      "recentCount": 7,
-      "previousCount": 11,
-      "growthPct": -36
-    },
-    {
-      "label": "Linux",
-      "recentCount": 13,
-      "previousCount": 22,
-      "growthPct": -41
-    },
-    {
-      "label": "Python",
-      "recentCount": 6,
-      "previousCount": 11,
-      "growthPct": -45
-    },
-    {
-      "label": "IA/LLM",
-      "recentCount": 138,
-      "previousCount": 262,
-      "growthPct": -47
-    },
-    {
-      "label": "DevOps",
-      "recentCount": 1,
-      "previousCount": 2,
-      "growthPct": -50
-    },
-    {
-      "label": "AWS",
-      "recentCount": 2,
-      "previousCount": 4,
-      "growthPct": -50
-    },
-    {
-      "label": "C#",
-      "recentCount": 1,
-      "previousCount": 2,
-      "growthPct": -50
+      "previousCount": 1,
+      "growthPct": 100
     }
   ],
   "recentMonths": [
+    "2026-10",
+    "2026-11"
+  ],
+  "previousMonths": [
     "2026-08",
     "2026-09"
   ],
-  "previousMonths": [
-    "2026-06",
-    "2026-07"
-  ],
   "dateRange": {
-    "from": "2022-05-06T15:20:01.158Z",
-    "to": "2026-09-10T00:17:11.093Z"
+    "from": "2022-05-06T18:11:22.451Z",
+    "to": "2026-12-26T01:17:45.905Z"
   },
   "insights": [
-    "IA/LLM lidera o volume (2170 posts) e caiu 47% no bimestre.",
-    "JavaScript cresceu no bimestre: de 4 pra 8 posts (+100%).",
-    "CI/CD, PostgreSQL e VSCode: menos posts, mais tabcoins por post.",
-    "React e React Native aparecem juntos em 90 posts: quem cita um, cita o outro."
+    "IA/LLM lidera o volume (2872 posts) e cresceu 34% no bimestre.",
+    "Docker cresceu no bimestre: de 1 pra 14 posts (+1300%).",
+    "CI/CD, VSCode e PostgreSQL: menos posts, mais tabcoins por post.",
+    "Copilot e GitHub aparecem juntos em 49 posts, mais que qualquer outra dupla."
   ]
 }
