@@ -101,3 +101,11 @@
 .rise-in {
   animation: rise-in 420ms ease-out both;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .boot-flicker,
+  .cursor-blink,
+  .rise-in {
+    animation: none;
+  }
+}
