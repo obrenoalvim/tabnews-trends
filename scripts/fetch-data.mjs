@@ -1,4 +1,5 @@
 import { readFile, writeFile } from 'node:fs/promises';
+import { pathToFileURL } from 'node:url';
 
 import { KEYWORDS } from './keywords.mjs';
 
@@ -16,18 +17,12 @@ function escapeRegex(str) {
   return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
-const compiledKeywords = KEYWORDS.map((kw) => ({
-  ...kw,
-  patterns: kw.aliases.map((alias) => new RegExp(`(?<![a-z0-9])${escapeRegex(alias.toLowerCase())}(?![a-z0-9])`, 'i')),
-}));
+const labelByAlias = new Map(KEYWORDS.flatMap((kw) => kw.aliases.map((alias) => [alias, kw.label])));
+const longestFirst = [...labelByAlias.keys()].sort((a, b) => b.length - a.length).map(escapeRegex);
+const keywordPattern = new RegExp(`(?<![\\p{L}\\p{N}])(?:${longestFirst.join('|')})(?![\\p{L}\\p{N}])`, 'gu');
 
-function matchKeywords(text) {
-  const lower = text.toLowerCase();
-  const matched = new Set();
-  for (const kw of compiledKeywords) {
-    if (kw.patterns.some((p) => p.test(lower))) matched.add(kw.label);
-  }
-  return matched;
+export function matchKeywords(text) {
+  return new Set(Array.from(text.toLowerCase().matchAll(keywordPattern), ([alias]) => labelByAlias.get(alias)));
 }
 
 async function sleep(ms) {
@@ -56,8 +51,7 @@ async function fetchAllPosts() {
     const response = await fetchWithRetry(url);
 
     if (!response.ok) {
-      console.error(`Falhou pagina ${page}: HTTP ${response.status}`);
-      break;
+      throw new Error(`Falhou pagina ${page}: HTTP ${response.status}. Nada foi salvo, roda de novo.`);
     }
 
     if (page === 1) {
@@ -98,7 +92,7 @@ function monthKey(isoDate) {
   return isoDate.slice(0, 7); // YYYY-MM
 }
 
-function buildGraph(posts, bodies = {}) {
+export function buildGraph(posts, bodies = {}, now = new Date()) {
   const nodeCounts = new Map();
   const nodeTabcoins = new Map();
   const edgeCounts = new Map();
@@ -153,7 +147,10 @@ function buildGraph(posts, bodies = {}) {
     })
     .filter((e) => validLabels.has(e.source) && validLabels.has(e.target) && e.weight >= 2);
 
-  const months = [...new Set(posts.filter((p) => p.published_at).map((p) => monthKey(p.published_at)))].sort();
+  const currentMonth = monthKey(now.toISOString());
+  const months = [...new Set(posts.filter((p) => p.published_at).map((p) => monthKey(p.published_at)))]
+    .filter((month) => month < currentMonth)
+    .sort();
   const recentMonths = months.slice(-2);
   const previousMonths = months.slice(-4, -2);
 
@@ -167,8 +164,7 @@ function buildGraph(posts, bodies = {}) {
       return { label: node.id, recentCount, previousCount, growthPct };
     })
     .filter((t) => t.recentCount + t.previousCount >= 3)
-    .sort((a, b) => b.growthPct - a.growthPct)
-    .slice(0, 15);
+    .sort((a, b) => b.growthPct - a.growthPct);
 
   return {
     nodes,
@@ -227,7 +223,7 @@ function computeInsights({ nodes, edges, trending }) {
   if (topPairing && byId.has(topPairing.source) && byId.has(topPairing.target)) {
     const a = byId.get(topPairing.source).label;
     const b = byId.get(topPairing.target).label;
-    insights.push(`${a} e ${b} aparecem juntos em ${topPairing.weight} posts: quem cita um, cita o outro.`);
+    insights.push(`${a} e ${b} aparecem juntos em ${topPairing.weight} posts, mais que qualquer outra dupla.`);
   }
 
   return insights;
@@ -264,6 +260,7 @@ async function main() {
     generatedAt: new Date().toISOString(),
     postsAnalyzed: posts.length,
     ...graph,
+    trending: graph.trending.slice(0, 15),
     insights,
   };
 
@@ -271,7 +268,9 @@ async function main() {
   console.log(`Pronto: ${OUTPUT_FILE.pathname} atualizado. Roda "npm run dev" pra ver.`);
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

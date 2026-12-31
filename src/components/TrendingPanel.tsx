@@ -1,22 +1,40 @@
-import type { TrendingEntry } from '../types';
+import type { TrendNode, TrendingEntry } from '../types';
 
-export function TrendingPanel({ entries }: { entries: TrendingEntry[] }) {
+interface TrendingPanelProps {
+  entries: TrendingEntry[];
+  nodes: TrendNode[];
+  onPick: (id: string) => void;
+}
+
+export function TrendingPanel({ entries, nodes, onPick }: TrendingPanelProps) {
   const maxCount = Math.max(...entries.flatMap((e) => [e.recentCount, e.previousCount]), 1);
 
   return (
     <div className="border-accent-dim/30 rounded border bg-ink-raised/60 p-4">
       <h2 className="text-paper-dim mb-3 font-mono text-xs uppercase tracking-[0.2em]">
-        crescimento · últimos 2 meses vs 2 anteriores
+        crescimento · últimos 2 meses completos vs 2 anteriores
       </h2>
 
       <ul className="space-y-2.5">
-        {entries.map((entry, i) => (
+        {entries.map((entry, i) => {
+          const id = nodes.find((n) => n.label === entry.label)?.id;
+          return (
           <li
             key={entry.label}
             className="rise-in grid grid-cols-[110px_1fr_64px] items-center gap-3"
             style={{ animationDelay: `${i * 35}ms` }}
           >
-            <span className="truncate font-mono text-sm text-paper">{entry.label}</span>
+            {id ? (
+              <button
+                type="button"
+                onClick={() => onPick(id)}
+                className="min-h-10 min-w-0 truncate text-left font-mono text-sm text-paper hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              >
+                {entry.label}
+              </button>
+            ) : (
+              <span className="truncate font-mono text-sm text-paper">{entry.label}</span>
+            )}
 
             <div className="relative h-3.5 overflow-hidden rounded-sm bg-black/40">
               <div
@@ -38,7 +56,8 @@ export function TrendingPanel({ entries }: { entries: TrendingEntry[] }) {
               {entry.growthPct}%
             </span>
           </li>
-        ))}
+          );
+        })}
       </ul>
     </div>
   );

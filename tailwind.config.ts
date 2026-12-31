@@ -8,7 +8,7 @@ export default {
         ink: '#08111d',
         'ink-raised': '#0e1c2e',
         paper: '#dbe9f5',
-        'paper-dim': '#5c7891',
+        'paper-dim': '#86a1b9',
         accent: '#5ad1ff',
         'accent-dim': '#1c3f57',
         alarm: '#ff6b6b',

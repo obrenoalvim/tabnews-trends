@@ -61,7 +61,9 @@ async function main() {
 
     try {
       const response = await fetchWithRetry(url);
-      bodies[post.id] = response.ok ? (await response.json()).body || '' : '';
+      if (response.ok) bodies[post.id] = (await response.json()).body || '';
+      else if (response.status === 404) bodies[post.id] = '';
+      else throw new Error(`HTTP ${response.status}`);
     } catch (err) {
       console.error(`Falhou ${post.owner_username}/${post.slug}: ${err.message}`);
     }
